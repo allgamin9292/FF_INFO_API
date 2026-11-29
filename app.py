@@ -46,8 +46,8 @@ BD_CREDS = {
 }
 
 IND_CREDS = {
-    "uid": "7949920781", 
-    "password": "9E6B0D1620CF285C79D9704F9CD6B11D424530386557F1CFB0A5390DE93A3016"
+    "uid": "8512261571", 
+    "password": "NG_SUJEET_qJyqJqQUscDPFCATM02eGW3JUr"
 }
 
 BR_CREDS = {
@@ -467,8 +467,8 @@ def home():
         "version": "OB55",
         "endpoint": "/info?uid=UID",
         "example": "/info?uid=2084018498",
-        "priority": "BD → IND → BR",
-        "credit": "@NAJMI_ADMIN_2"
+        "priority": "IND → BD → BR",
+        "credit": "@TENZOOGAMER"
     })
 
 @app.route('/status')
